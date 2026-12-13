@@ -1,9 +1,0 @@
-[Unit]
-Description=Get the Postgres dump via Tailscale
-After=network-online.target
-Wants=network-online.target
-OnFailure=ntfy_backup_recieve_failure.service
-
-[Service]
-Type=oneshot
-ExecStart=/usr/local/sbin/get_postgres_dump.sh
